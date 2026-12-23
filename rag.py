@@ -38,3 +38,31 @@ def retrieve(question ,chunks , embeddings,k=3):
     
     indices = scores.argsort()[-k:][::-1]
     
+    return [chunks[i] for i in indices]
+
+
+def generate_answer(question,chunks):
+    context = "\n\n".join(chunks)
+    
+    response = client.chat.completions.create(
+        model = "llama-3.1-8b-instant",
+        messages = [
+            {
+                "role" : "system",
+                "content" : (
+                    "You are an AI tutor. "
+                    "Anwser using only the provided chapter context. "
+                    "Explain in simple language. "
+                    "If the answer is not in the context, say so."
+                )
+            },
+            {
+                "role" : "user",
+                "context" : f"Context:\n{context}\n\nQuestion: {question}"
+            }
+        ],
+        temperature=0.2,
+        max_tokens= 500
+    )
+    
+    return response.choices[0].message.content 
