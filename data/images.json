@@ -1,0 +1,44 @@
+[
+    {
+        "id": "img_001",
+        "filename": "bell.png",
+        "title": "Bell Vibration",
+        "keywords": ["bell", "vibration", "sound"],
+        "description": "A vibrating bell producing sound"
+    },
+    {
+        "id": "img_002",
+        "filename": "sound_wave.png",
+        "title": "Sound Wave",
+        "keywords": ["wave", "compression", "rarefaction"],
+        "description": "Propagation of longitudinal sound waves"
+    },
+    {
+        "id": "img_003",
+        "filename": "human_ear.png",
+        "title": "Human Ear",
+        "keywords": ["ear", "hearing", "eardrum"],
+        "description": "Structure of the human ear and hearing mechanism"
+    },
+    {
+        "id": "img_004",
+        "filename": "amplitude.png",
+        "title": "Amplitude",
+        "keywords": ["amplitude", "loudness"],
+        "description": "Relationship between wave amplitude and loudness"
+    },
+    {
+        "id": "img_005",
+        "filename": "frequency.png",
+        "title": "Frequency",
+        "keywords": ["frequency", "pitch", "hertz"],
+        "description": "Relationship between sound frequency and pitch"
+    },
+    {
+        "id": "img_006",
+        "filename": "vibration.png",
+        "title": "Vibration",
+        "keywords": ["vibration", "oscillation", "tuning fork"],
+        "description": "A vibrating tuning fork producing sound"
+    }
+]
