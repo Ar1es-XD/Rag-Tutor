@@ -68,3 +68,7 @@ Run the automated endpoint and retrieval self-check (offline, stubs LLM generati
 ```bash
 python check.py
 ```
+
+## Demo Video
+
+A 2m 31s walkthrough of the architecture, pipeline code, and live chatbot session (`Sound.pdf` upload, grounded Q&A with inline diagrams, and out-of-chapter refusal) is available at [demo.mp4](demo.mp4).
